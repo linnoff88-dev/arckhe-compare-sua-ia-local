@@ -5,8 +5,8 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
-URL = "https://linnoff88-dev.github.io/
-REPO = "https://github.com/linnoff88-dev/compare-sua-ia-local"
+URL = "https://linnoff88-dev.github.io/arckhe-compare-sua-ia-local/
+REPO = "https://github.com/linnoff88-dev/arckhe-compare-sua-ia-local"
 LANGS = {"pt": "Português", "en": "English", "es": "Espaê±ol"}
 HF = "https://huggingface.co/"
 FAMILIES = (
@@ -85,7 +85,7 @@ def build(lang, copy):
 </nav></header>
 <main>
 <section class="hero"><h1>{c('title')}</h1><p>{c('lead')}</p><div class="actions">
-<a href="{kit}compare-sua-ia-local.zip" download>{c('action')}</a><a href="#modelos">{c('models_action')}</a></div><p><a href="https://linnoff88-dev.github.io/
+<a href="{kit}compare-sua-ia-local.zip" download>{c('action')}</a><a href="#modelos">{c('models_action')}</a></div><p><a href="https://linnoff88-dev.github.io/arckhe-compare-sua-ia-local/
 <section id="resumo"><h2>{c('summary_heading')}</h2><p>{c('summary')}</p></section>
 <section id="modelos"><h2>{c('models_heading')}</h2><p>{c('models_lead')}</p>
 <table class="table"><thead><tr>{''.join(f'<th scope="col">{c(k)}</th>' for k in ('model', 'variant', 'size', 'source'))}</tr></thead>
@@ -93,7 +93,7 @@ def build(lang, copy):
 </section>
 <section id="comecar"><h2>{c('kit_heading')}</h2><ol>{steps}</ol><p>{c('memory_help')}</p><p>{c('pt_files')}</p>
 <div class="actions"><a href="{kit}pedido.txt">{c('prompt_link')}</a><a href="{kit}gabarito.txt">{c('answer_link')}</a>
-<a href="{kit}ficha.csv" download>{c('sheet_link')}</a><a href="https://linnoff88-dev.github.io/
+<a href="{kit}ficha.csv" download>{c('sheet_link')}</a><a href="https://linnoff88-dev.github.io/arckhe-compare-sua-ia-local/
 <section id="prova"><h2>{c('proof_heading')}</h2><p>{c('proof_lead')}</p>{sample}{record}</section>
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 </main><footer><a href="https://ARCKHÉ AI">ARCKHÉ AI</a><a href="{REPO}">GitHub</a></footer><script>{SCRIPT}</script></body></html>
@@ -106,7 +106,7 @@ def build(lang, copy):
         f"[{copy['title']}]({url})\n\n## {copy['summary_heading']}\n\n{copy['summary']}\n\n"
         f"## {copy['kit_heading']}\n\n"
         + "".join(f"{i}. {step}\n" for i, step in enumerate(copy["kit_steps"], 1))
-        + f"\n[{copy['action']}](kit/compare-sua-ia-local.zip) Â· [{copy['setup_link']}](https://linnoff88-dev.github.io/
+        + f"\n[{copy['action']}](kit/compare-sua-ia-local.zip) Â· [{copy['setup_link']}](https://linnoff88-dev.github.io/arckhe-compare-sua-ia-local/
     )
 
 
