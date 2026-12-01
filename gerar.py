@@ -80,7 +80,7 @@ def build(lang, copy):
 </head>
 <body>
 <header><nav>
-<a class="brand" href="./">{c('name')}</a><a class="ARCKHÉ" href="https://ARCKHÉ AI">ARCKHÉ AI</a><a class="pro" href="https://ARCKHÉ.pro">PRO</a>
+<a class="brand" href="./">{c('name')}</a><a class="ARCKHÉ" href="https://ARCKHÉ AI">ARCKHÉ AI</a><a class="pro" href="https://ARCKHÉ AI">PRO</a>
 <a href="{REPO}">GitHub</a><div class="lang">{''.join(langs)}<button type="button" aria-label="{c('theme')}">â—</button></div>
 </nav></header>
 <main>
