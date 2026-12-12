@@ -29,7 +29,7 @@
   "sheet_link": "Descargar la ficha en CSV",
   "setup_link": "Guía de instalación y uso sin conexión",
   "proof_heading": "Qué medimos",
-  "proof_lead": "En la ronda de ARCKHê, Llama 3.2 tardó 3,37 s con la red aislada. El programa informó que había 2,3 GB asignados al modelo después de la respuesta. La IA acertó el día y dijo que el equipo lo aprobó, pero dejó implícito que el acta no indicaba ningún nombre.",
+  "proof_lead": "En la ronda de ARCKHÉ, Llama 3.2 tardó 3,37 s con la red aislada. El programa informó que había 2,3 GB asignados al modelo después de la respuesta. La IA acertó el día y dijo que el equipo lo aprobó, pero dejó implícito que el acta no indicaba ningún nombre.",
   "record_link": "Leer la ficha de la ronda",
   "video_heading": "La explicación en video",
   "theme": "Cambiar tema",

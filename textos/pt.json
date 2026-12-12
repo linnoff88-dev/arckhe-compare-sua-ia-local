@@ -29,7 +29,7 @@
   "sheet_link": "Baixar a ficha em CSV",
   "setup_link": "Guia de instalação e uso sem rede",
   "proof_heading": "O que medimos",
-  "proof_lead": "Na rodada ARCKHê, o Llama 3.2 levou 3,37 s com a rede isolada. O programa informou 2,3 GB alocados ao modelo depois da resposta. A IA acertou o dia e disse que a equipe aprovou, mas deixou implícito que a ata não trazia um nome.",
+  "proof_lead": "Na rodada ARCKHÉ, o Llama 3.2 levou 3,37 s com a rede isolada. O programa informou 2,3 GB alocados ao modelo depois da resposta. A IA acertou o dia e disse que a equipe aprovou, mas deixou implícito que a ata não trazia um nome.",
   "record_link": "Ler a ficha da rodada",
   "video_heading": "A explicação em vídeo",
   "theme": "Alternar tema",

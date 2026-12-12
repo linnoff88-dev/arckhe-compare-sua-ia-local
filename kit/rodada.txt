@@ -1,4 +1,4 @@
-Rodada ARCKHê • 22/11/2026
+Rodada ARCKHÉ • 22/11/2026
 
 Modelo: Llama 3.2 3B Instruct, Q4_K_M, ID local a80c4f17acd5.
 Equipamento: NVIDIA GB10, Linux, Ollama. Contexto de 2.048 tokens.
